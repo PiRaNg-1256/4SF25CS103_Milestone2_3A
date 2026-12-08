@@ -1,5 +1,7 @@
 # SpendWise: AI Expense Tracker
 
+**Live demo:** https://4-sf-25-cs-103-milestone2-3-a-7ih9.vercel.app
+
 **Problem:** Students stop tracking expenses because entering each one (title, amount, category, date) is tedious, and a list of numbers alone doesn't tell them where to cut back.
 
 **Solution:** Type an expense in plain words ("Paid 450 for an Uber to the airport yesterday") and AI fills in the form. The insights page uses AI to analyse your spending and suggest specific ways to save.
